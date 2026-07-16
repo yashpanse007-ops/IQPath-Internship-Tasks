@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Timetable</title>
+<style>
+    body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            color: #000000;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 4px 6px rgba(93, 0, 147, 0.1);
+        }
+        caption {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+        thead {
+            background-color: #173948;
+            color: #ffffff;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .time-col {
+            font-weight: bold;
+            background-color: #eaeded;
+            width: 12%;
+        }
+</style>    
+</head>
+<body>
+    <table>
+        <caption>My Weekly Timetable</caption>
+        <thead>
+            <tr>
+                <th>Time</th>
+                <th>Mon</th>
+                <th>Tue</th>
+                <th>Wed</th>
+                <th>Thurs</th>
+                <th>Fri</th>
+                <th>Sat</th>
+                <th>Sun</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="time-col">09:00 - 10:30</td>
+                <td>Mathematics</td>
+                <td>Physics</td>
+                <td>Mathematics</td>
+                <td>Physics</td>
+                <td>Data Structures</td>
+                <td>Self Study</td>
+                <td>Rest</td>
+            </tr>
+            <tr>
+                <td class="time-col">10:45 - 12:15</td>
+                <td>Web Dev Lab</td>
+                <td>Technical Writing</td>
+                <td>Web Dev Lab</td>
+                <td>Operating Systems</td>
+                <td>Data Structures</td>
+                <td>Project Work</td>
+                <td>Rest</td>
+            </tr>
+            <tr>
+                <td class="time-col">13:15 - 14:45</td>
+                <td>Operating Systems</td>
+                <td>Mathematics</td>
+                <td>Database Systems</td>
+                <td>Database Systems</td>
+                <td>Technical Writing</td>
+                <td>Library</td>
+                <td>Weekly Review</td>
+            </tr>
+            <tr>
+                <td class="time-col">15:00 - 16:30</td>
+                <td>Computer Networks</td>
+                <td>Database Lab</td>
+                <td>Computer Networks</td>
+                <td>Database Lab</td>
+                <td>Club Activities</td>
+                <td>Sports</td>
+                <td>Hobbies</td>
+            </tr>
+            <tr>
+                <td class="time-col">17:00 - 18:30</td>
+                <td>Gym</td>
+                <td>Self Study</td>
+                <td>Gym</td>
+                <td>Project Mentoring</td>
+                <td>Free Slot</td>
+                <td>Gym</td>
+                <td>Planning</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

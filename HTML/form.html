@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <script src="https://cdn.tailwindcss.com"></script>   
+</head>
+<body class="p-6 max-w-md mx-auto font-sans">
+
+    <form action="#" class="space-y-4">
+        <h2 class="text-xl font-bold">Contact Us</h2>
+        
+        <div class="flex flex-col">
+            <label for="name">Name *</label>
+            <input type="text" id="name" name="name" required class="border p-1">
+        </div>
+
+        <div class="flex flex-col">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required class="border p-1">
+        </div>
+
+        <div class="flex flex-col">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" class="border p-1">
+        </div>
+
+        <fieldset class="border p-3">
+            <legend class="px-1">Inquiry Type</legend>
+            <div class="flex gap-4">
+                <label><input type="radio" name="inquiry_type" value="general" checked> General Inquiry</label>
+                <label><input type="radio" name="inquiry_type" value="support"> Support</label>
+                <label><input type="radio" name="inquiry_type" value="feedback"> Feedback</label>
+            </div>
+        </fieldset>
+
+        <div class="flex flex-col">
+            <label for="city">City</label>
+            <select id="city" name="city" class="border p-1 bg-white">
+                <option>Select your city</option>
+                <option>New York</option>
+                <option>Los Angeles</option>
+                <option>Chicago</option>
+                <option>Houston</option>
+                <option>Phoenix</option>
+            </select>
+        </div>
+
+        <div class="flex flex-col">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" class="border p-1">
+        </div>
+
+        <div class="flex flex-col">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" required class="border p-1 h-20"></textarea>
+        </div>
+
+        <label class="flex items-center gap-2">
+            <input type="checkbox" id="newsletter" name="newsletter" value="subscribe"> 
+            Subscribe to newsletter
+        </label>
+
+        <div class="flex gap-4">
+            <button type="submit" class="bg-gray-800 text-white px-4 py-1.5">Submit</button>
+            <button type="reset" class="bg-gray-200 text-black px-4 py-1.5">Reset</button>
+        </div>
+    </form>
+
+</body>
+</html>
