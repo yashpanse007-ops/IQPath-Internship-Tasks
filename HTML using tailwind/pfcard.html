@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-slate-50 min-h-screen flex items-center justify-center p-4">
+    <div class="max-w-xs bg-white border border-slate-200 rounded-2xl 
+        shadow-sm p-9 text-center">
+        <div class="space-y-2">
+            <img src="IMG_7242.jpg" alt="Yash Panse" class="w-24 h-24 mx-auto 
+            rounded-full object-cover border-2 border-slate-100">
+            <h1 class="text-xl font-bold text-slate-900">Yash Panse</h1>
+            <p class="text-sm text-slate-500 font-medium">Full-Stack Developer</p>
+        </div>
+
+        <div class="flex justify-between gap-6 border-y border-slate-100 py-5 my-5 bg-slate-50">
+            <div class="flex flex-1 flex-col">
+                <span class="text-lg font-bold text-slate-900">12</span>
+                <span class="text-sm text-slate-500">Posts</span>
+            </div>
+            <div class="flex flex-1 flex-col">
+                <span class="text-lg font-bold text-slate-900">1,000</span>
+                <span class="text-sm text-slate-500">Followers</span>
+            </div>
+            <div class="flex flex-1 flex-col">
+                <span class="text-lg font-bold text-slate-900">100</span>
+                <span class="text-sm text-slate-500">Following</span>
+            </div>
+        </div>
+
+        <div>
+            <button type="button" class="w-full bg-blue-600 hover:bg-blue-700 text-white 
+            font-semibold py-2 rounded-xl transition duration-200 cursor-pointer
+            transform transition duration-300 ease-in-out 
+             hover:scale-105 hover:shadow-lg hover:-translate-y-1">Follow</button>
+        </div>
+    </div>
+</body>
+</html>
