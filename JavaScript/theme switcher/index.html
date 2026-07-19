@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theme Switcher</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @custom-variant dark (&:where(.dark, .dark *));
+    </style>
+</head>
+<body class="bg-white text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 min-h-screen flex items-center justify-center">
+    <div class="text-center">
+        <h1 class="text-xl font-bold mb-2">Theme Switcher</h1>
+        <p class="text-slate-500 dark:text-slate-400 mb-4">Click the button below!</p>
+        <button id="theme-btn" class="px-4 py-2 bg-slate-900 text-white 
+        dark:bg-white dark:text-slate-900 font-medium rounded-md hover:shadow-lg 
+        hover:-translate-y-1 transition duration-300 ">Toggle Theme</button>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

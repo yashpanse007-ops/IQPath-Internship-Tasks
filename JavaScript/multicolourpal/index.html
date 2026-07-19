@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-button color palette</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-slate-100 min-h-screen flex flex-col items-center justify-center space-y-6">
+    <div id="color-box" class="w-50 h-50 bg-slate-300 rounded-xl shadow-md transition-colors duration-300"></div>
+    <div class="flex flex-wrap gap-4 p-4">
+        <button data-color="bg-red-500" class="px-4 py-2 rounded-md bg-red-500 font-medium text-white 
+         hover:-translate-y-1 transition duration-300">Red</button>
+        <button data-color="bg-blue-500" class="px-4 py-2 rounded-md bg-blue-500 font-medium text-white 
+         hover:-translate-y-1 transition duration-300">Blue</button>
+        <button data-color="bg-green-500" class="px-4 py-2 rounded-md bg-green-500 font-medium text-white 
+         hover:-translate-y-1 transition duration-300">Green</button>
+        <button data-color="bg-purple-500" class="px-4 py-2 rounded-md bg-purple-500 font-medium text-white 
+         hover:-translate-y-1 transition duration-300">Purple</button>
+
+        <button id="reset-btn" class="px-4 py-2 rounded-md bg-slate-600 font-medium text-white 
+         hover:bg-slate-700 hover:-translate-y-1 transition duration-300 cursor-pointer ml-4">
+            Reset
+        </button>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
